@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "defaultTarget": "all",
+  "githubAccount": "DoubleQlic",
+  "hosting": {
+    "provider": "netlify",
+    "siteId": "964f4fca-8765-4491-884a-c406a7728351"
+  },
+  "buildScript": "build",
+  "beforePublish": [],
+  "afterPublish": [],
+  "publishedSite": {
+    "hosting": {
+      "provider": "netlify",
+      "siteId": "964f4fca-8765-4491-884a-c406a7728351"
+    },
+    "source": "discovered",
+    "url": "https://tutorial2-ts12.netlify.app"
+  }
+}
