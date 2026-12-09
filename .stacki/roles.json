@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "defaultRole": "admin",
+  "roles": [
+    {
+      "id": "admin",
+      "name": "Admin",
+      "members": [
+        "DoubleQlic"
+      ]
+    },
+    {
+      "id": "client",
+      "name": "Client",
+      "members": [],
+      "access": [
+        "panel:elements",
+        "panel:pages",
+        "panel:navigator",
+        "panel:components",
+        "panel:assets",
+        "panel:cms",
+        "panel:history",
+        "panel:settings",
+        "panel:searchFiles",
+        "page:create",
+        "page:delete",
+        "page:rename",
+        "publish",
+        "settings:editor",
+        "cli:read"
+      ]
+    }
+  ]
+}
